@@ -1,1 +1,1 @@
-Hier test ik de framework op UX, DX en UI.
+Hier test ik de framework op UX, DX en CX.
