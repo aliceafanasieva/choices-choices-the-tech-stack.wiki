@@ -1,0 +1,1 @@
+Hier beschrijf ik hoe ik met de Nuxt.js project heb opgestart. 
