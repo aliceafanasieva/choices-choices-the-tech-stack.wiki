@@ -1,0 +1,1 @@
+Hier beschrijf ik hoe ik de website pagina heb gebouwd met Nuxt.js
